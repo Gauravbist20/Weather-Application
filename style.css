@@ -1,0 +1,90 @@
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+
+    background-image: url("ww.jpg");
+    background-size: cover;        
+    background-position: center;   
+    background-repeat: no-repeat; 
+    background-attachment: fixed;  
+
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    backdrop-filter: blur(15px);
+    background: rgba(255, 255, 255, 0.2);
+    padding: 30px;
+    border-radius: 20px;
+    width: 350px;
+    text-align: center;
+    color: #fff;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+}
+
+
+h1 {
+    margin-bottom: 20px;
+}
+
+
+.search-box {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 15px;
+}
+
+.search-box input {
+    padding: 10px;
+    border: none;
+    border-radius: 10px 0 0 10px;
+    width: 70%;
+    outline: none;
+}
+
+.search-box button {
+    padding: 10px;
+    border: none;
+    background: #ff9800;
+    color: white;
+    border-radius: 0 10px 10px 0;
+    cursor: pointer;
+}
+
+
+.location-btn {
+    margin-top: 10px;
+    padding: 10px;
+    border: none;
+    background: #673ab7;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+    width: 100%;
+}
+
+
+.weather-card {
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 15px;
+    background: rgba(0,0,0,0.3);
+    transition: 0.3s;
+}
+
+.weather-card:hover {
+    transform: scale(1.05);
+}
+
+
+.weather-card h2 {
+    margin: 10px 0;
+}
+
+.weather-card p {
+    margin: 5px 0;
+    font-size: 16px;
+}
