@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Weather Forecast App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>🌦️ Weather App</h1>
+
+    <div class="search-box">
+        <input type="text" id="cityInput" placeholder="Enter city name...">
+        <button id="searchBtn">🔍</button>
+    </div>
+
+    <button class="location-btn" onclick="getCurrentLocation()">📍 Use My Location</button>
+
+    <div id="weatherResult" class="weather-card"></div>
+
+    <h2>Weather Forecast</h2>
+    <div id="forecastContainer"></div>
+
+    <h2>Temperature Chart</h2>
+    <canvas id="weatherChart"></canvas>
+
+    <h2>Previous Searches</h2>
+    <div id="searchList"></div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
